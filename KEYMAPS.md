@@ -24,7 +24,7 @@ Live list: `;k` (fzf keymaps) or `:verbose map <key>`.
 | `;d` | document diagnostics (fzf) |
 | `;t` | TODO / FIX / FIXME (fzf) |
 
-Servers: lua_ls, gopls, jdtls, vtsls (+Vue), yamlls, pyright + ruff, terraformls, jsonls, dockerls, docker_compose. Inlay hints on.
+Servers: lua_ls, gopls, vtsls (+Vue), yamlls, pyright + ruff, terraformls, jsonls, dockerls, docker_compose. Inlay hints on.
 Server settings: `after/lsp/<name>.lua`. Add a server: `vim.lsp.enable` in `lua/plugins/lsp.lua`. Install binaries: `:Mason`.
 
 ## Reviewing agent changes (git)
@@ -51,7 +51,7 @@ Whole change (codediff.nvim, compact mode = changes + 8 lines context, explorer 
 | `<leader>dH` | repo history |
 | in the diff view | `<cr>` open file, `]c`/`[c` hunk, `]f`/`[f` file, `gc` toggle compact, `t` toggle inline/side-by-side, `-` stage file, `<leader>hs`/`hu`/`hr` stage/unstage/discard hunk, `q` close, `g?` help |
 
-Fzf git: `;gs` status, `;gc` commits, `<leader>fg` git files. Dashboard shows git status + log.
+Fzf git: `;gs` status, `;gc` commits, `<leader>fg` git files.
 
 ## Handing context to an agent
 
