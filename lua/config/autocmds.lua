@@ -20,7 +20,7 @@ au("BufEnter", {
 au("TextYankPost", {
   group = aug,
   callback = function()
-    vim.hl.on_yank()
+    vim.hl.hl_op()
   end,
 })
 
